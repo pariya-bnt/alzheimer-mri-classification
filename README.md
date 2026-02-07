@@ -37,12 +37,12 @@ This design enables the model to capture both local and global patterns efficien
 
 # Project Structure
 
-models/
-├── custom_layers.py
-├── attention.py
-├── r_block.py
-├── x_modules.py
-└── xnet_architecture.py
+models
+-  custom_layers.py
+-  attention.py
+-  r_block.py
+-  modules.py
+-  xnet_architecture.py
 
 
 
@@ -56,15 +56,6 @@ The model is implemented using **TensorFlow / Keras Functional API** with a stro
 emphasis on modularity, readability, and research-oriented design.
 
 All components can be reused independently in other architectures.
-
----
-# Usage
-
-```python
-from models.xnet_architecture import build_xnet_model
-
-model = build_xnet_model(input_shape=(128,128,3), num_classes=2)
-model.summary()
 
 # Design Goals
 
