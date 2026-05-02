@@ -10,7 +10,7 @@ This repository focuses **only on the architectural design** of the network.
 Application-specific training pipelines, datasets, and preprocessing strategies
 are intentionally omitted.
 
-# Architectural Ideas Behind XNet
+# Architectural Ideas Behind X_Modul
 
 X_Modul is built based on the following design principles:
 
