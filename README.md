@@ -1,6 +1,6 @@
 # alzheimer-mri-classification
 
-# XNet is a modular Multi-Branch CNN architecture with attention layer and learnable activation function
+# X_Modul is a modular Multi-Branch CNN architecture with attention layer and learnable activation function
 
 This Architecture is a custom-designed convolutional neural network architecture that combines
 multi-branch feature extraction, residual learning, and attention mechanisms
@@ -12,7 +12,7 @@ are intentionally omitted.
 
 # Architectural Ideas Behind XNet
 
-XNet is built based on the following design principles:
+X_Modul is built based on the following design principles:
 
 - Multi-branch convolutional modules for diverse feature extraction
 - Residual blocks for stable deep learning in deeper networks
@@ -42,7 +42,7 @@ models
 -  attention.py
 -  r_block.py
 -  modules.py
--  xnet_architecture.py
+-  X_Modul_architecture.py
 
 
 
@@ -59,7 +59,7 @@ All components can be reused independently in other architectures.
 
 # Design Goals
 
-XNet was designed to explore a novel deep learning architecture inspired by
+X_Modul was designed to explore a novel deep learning architecture inspired by
 state-of-the-art networks such as GoogLeNet and residual blocks, while
 integrating several newly designed components.
 
@@ -71,7 +71,7 @@ Key design principles include:
 - Modular and multi-branch design for robust feature extraction
 
 While originally applied to early detection of Alzheimer’s disease,
-XNet is a **general-purpose architecture** that can be utilized for
+X_Modul is a **general-purpose architecture** that can be utilized for
 other image classification, pattern recognition, and feature extraction tasks.
 This makes it a flexible backbone for a wide range of research projects.
 
